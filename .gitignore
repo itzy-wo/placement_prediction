@@ -3,3 +3,4 @@ venv/
 download
 campus_recruitment_classification.egg-info
 logs/
+__pycache__
