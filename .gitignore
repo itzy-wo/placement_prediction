@@ -1,0 +1,5 @@
+data/
+venv/
+download
+campus_recruitment_classification.egg-info
+logs/
